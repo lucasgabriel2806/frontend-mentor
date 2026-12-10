@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./qr-code-component/images/favicon-32x32.png">
+
+    <title>Projetos | Frontend Mentor</title>
+
+    <style>
+
+        @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .projects-container {
+            display: flex;
+            flex-direction: row;
+            gap: 30px;
+        }
+
+        .project {
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #000;
+            border-radius: 15px;
+            width: 400px;
+            height: 400px;
+            position: relative;
+        }
+
+        .project img {
+            width: 399px;
+            height: 200px;
+            border-radius: 15px 15px 0 0;
+        }
+
+        .project .project-info {
+            padding: 15px;
+        }
+
+        .project .project-info h1 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .project a {
+            background-color: #2966ac;
+            color: #fff;
+            text-decoration: none;
+            padding: 10px 0px;
+            width: 100px;
+            text-align: center;
+            position: absolute;
+            bottom: 15px;
+            right: 15px;
+            border-radius: 10px;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <div class="projects-container">
+
+        <div class="project">
+
+            <img src="./assets/qr-code-component.png" alt="Projeto QR Code Component">
+
+            <div class="project-info">
+
+                <h1>QR Code Component</h1>
+
+                <p>Um desafio perfeito para iniciantes em HTML e CSS. O layout do cartão não se altera, sendo ideal para quem ainda não aprendeu a criar layouts responsivos.</p>
+
+            </div>
+
+            <a href="/qr-code-component" target="_blank">Ver projeto</a>
+
+        </div>
+
+        <div class="project">
+
+            <img src="./assets/social-link-profile.png" alt="Projeto Social Link Profile">
+
+            <div class="project-info">
+
+                <h1>Social Link Profile</h1>
+
+                <p>Neste pequeno projeto, você criará seu perfil para compartilhamento de links em redes sociais. Você poderá até personalizá-lo e usá-lo para compartilhar todos os seus perfis de redes sociais!</p>
+
+            </div>
+
+            <a href="/social-link-profile" target="_blank">Ver projeto</a>
+
+        </div>
+
+        <div class="project">
+
+            <img src="./assets/blog-preview-card.png" alt="Projeto Blog Preview Card">
+
+            <div class="project-info">
+
+                <h1>Blog Preview Card</h1>
+
+                <p>Este desafio, que utiliza apenas HTML e CSS, é um projeto perfeito para iniciantes que desejam se familiarizar com os fundamentos de HTML e CSS, como a estrutura do HTML e o modelo de caixa.</p>
+
+            </div>
+
+            <a href="/blog-preview-card" target="_blank">Ver projeto</a>
+
+        </div>        
+
+    </div>
+    
+</body>
+</html>
