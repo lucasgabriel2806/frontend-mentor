@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Social links profile</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+
+    @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+    :root {
+      --green: hsl(75, 94%, 57%);
+      --white: hsl(0, 0%, 100%);
+      --grey-700: hsl(0, 0%, 20%);
+      --grey-800: hsl(0, 0%, 12%);
+      --grey-900: hsl(0, 0%, 8%);
+      --font-size-paragraph: 14px;
+      --font-family: 'Inter', sans-serif;
+      --font-weight-regular: 400;
+      --font-weight-semibold: 600;
+      --font-weight-bold: 700;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: var(--grey-900);
+      font-family: var(--font-family);
+    }
+
+    .card-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 345px;
+      background-color: var(--grey-800);
+      padding: 35px;
+      border-radius: 10px;
+    }
+
+    .card-container img {
+      width: 80px;
+      border-radius: 50%;
+      margin-bottom: 20px;
+    }
+
+    .card-container h1 {
+      color: var(--white);
+      font-size: 22px;
+      font-weight: var(--font-weight-semibold);
+      margin-bottom: 8px;
+    }
+
+    .card-container address {
+      color: var(--green);
+      font-style: normal;
+      font-size: 12.5px;
+      font-weight: var(--font-weight-semibold);
+      margin-bottom: 25px;
+    }
+
+    .card-container p {
+      color: var(--white);
+      font-weight: var(--font-weight-regular);
+      font-size: 12.5px;
+      margin-bottom: 20px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      text-align: center;
+      width: 100%;
+    }
+
+    .social-links a {
+      color: var(--white);
+      display: block;
+      padding: 12px 0px;
+      border-radius: 7px;
+      text-decoration: none;
+      font-weight: var(--font-weight-semibold);
+      font-size: 12.5px;
+      background-color: var(--grey-700);
+    }
+
+    .social-links a:hover {
+      background-color: var(--green);
+      color: var(--grey-900);
+      cursor: pointer;
+    }
+
+    .attribution { position: absolute; bottom: 0; font-size: 16px; text-align: center; color: var(--white); }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <div class="card-container">
+
+    <img src="./assets/images/avatar-lucas.jpg" alt="Profile picture of Lucas Gabriel">
+
+    <h1>Lucas Gabriel</h1>
+    
+    <address>Jaú - São Paulo, Brazil</address>
+
+    <p>"Front-end developer React JS."</p>
+
+    <div class="social-links">
+      <a href="https://github.com/lucasgabriel2806" target="_blank">GitHub</a>
+      <a href="https://www.frontendmentor.io/profile/lucasgabriel2806" target="_blank">Frontend Mentor</a>
+      <a href="https://www.linkedin.com/in/lucas-gabriel-de-paula-pinto-065734241/" target="_blank">LinkedIn</a>
+      <a href="https://www.facebook.com/lucasgabriel.depaulapinto/" target="_blank">Facebook</a>
+      <a href="https://www.instagram.com/lucasgabriel.2006/" target="_blank">Instagram</a>
+    </div>
+
+  </div>
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    <br>
+    Coded by <a href="https://github.com/lucasgabriel2806" target="_blank">Lucas Gabriel de Paula Pinto</a>.
+  </footer>
+
+</body>
+</html>
