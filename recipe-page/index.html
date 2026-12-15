@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Recipe page</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+
+    /* GOOGLE FONTS */
+    @import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+    :root {
+      --white: hsl(0, 0%, 100%);
+      --stone-100: hsl(30, 54%, 90%);
+      --stone-150: hsl(30, 18%, 87%);
+      --stone-600: hsl(30, 10%, 34%);
+      --stone-900: hsl(24, 5%, 18%);
+      --brown-800: hsl(14, 45%, 36%);
+      --rose-800: hsl(332, 51%, 32%);
+      --rose-50: hsl(330, 100%, 98%);
+      --font-size-paragraph: 16px;
+      --font-young-serif: 'Young Serif', serif;
+      --font-outfit: 'Outfit', sans-serif;
+      --font-weight-400: 400;
+      --font-weight-600: 600;
+      --font-weight-700: 700;
+    }
+
+    * {      
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      display: flex;
+      justify-content: center;
+      background-color: var(--stone-100);
+      margin-top: 150px;
+      margin-bottom: 150px;
+    }
+
+    /* MAIN */
+
+    main.recipe-container {
+      display: flex;
+      flex-direction: column;
+      width: 800px;
+      padding: 50px;
+      border-radius: 25px;
+      background-color: var(--white);
+    }
+
+    main.recipe-container img {
+      width: 700px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    main.recipe-container h1 {
+      font-family: var(--font-young-serif);
+      color: var(--stone-900);
+      font-size: 42px;
+      font-weight: var(--font-weight-400);
+      margin-bottom: 20px;
+    }
+
+    main.recipe-container p {
+      font-size: var(--font-size-paragraph);
+      font-family: var(--font-outfit);
+      color: var(--stone-600);
+      margin-bottom: 20px;
+    }
+
+    /* PREPARATION TIME */
+
+    section.preparation-time {
+      background-color: var(--rose-50);      
+      font-family: var(--font-outfit);
+      padding: 30px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+    }
+
+    section.preparation-time h2 {
+      color: var(--rose-800);
+      font-size: 20px;
+      font-weight: var(--font-weight-600);
+      margin-bottom: 15px;
+    }
+
+    section.preparation-time ul {
+      list-style-position: outside;
+      padding-left: 22px;
+      color: var(--stone-600);
+    }
+
+    section.preparation-time ul li {
+      padding-left: 20px;
+      line-height: 2;
+    }
+
+    section.preparation-time ul li::marker {
+      color: var(--rose-800);
+      font-size: 15px;
+    }
+
+    section.preparation-time ul li b {
+      font-weight: var(--font-weight-600);
+    }    
+
+    /* INGREDIENTS */
+
+    section.ingredients h2,
+    section.instructions h2,
+    section.nutrition h2 {
+      color: var(--brown-800);
+      font-family: var(--font-young-serif);
+      font-weight: var(--font-weight-400);
+      font-size: 30px;
+      margin-bottom: 20px;
+    }
+
+    hr {
+      border: none;
+      height: 1px;
+      background-color: var(--stone-150);
+    }
+
+    section.ingredients {
+      margin-bottom: 30px;
+    }
+
+    section.ingredients ul {
+      list-style-position: outside;
+      padding-left: 22px;
+      color: var(--stone-600);
+      margin-bottom: 20px;
+    }
+
+    section.ingredients ul li {
+      padding-left: 20px;
+      line-height: 2;
+    }
+
+    section.ingredients ul li::marker {
+      font-size: 15px;
+    }    
+    
+    /* INSTRUCTIONS */
+
+    section.instructions {
+      margin-bottom: 30px;
+    }
+
+    section.instructions ol {
+      list-style-position: outside;
+      padding-left: 22px;
+      color: var(--stone-600);
+      margin-bottom: 20px;
+      font-family: var(--font-outfit);
+    }
+
+    section.instructions ol li {
+      padding-left: 20px;
+      line-height: 2;
+    }
+
+    section.instructions ol li::marker {
+      font-weight: var(--font-weight-700);
+      font-size: 16px;
+    }
+
+    /* NUTRITION */
+
+    section.nutrition table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    section.nutrition table tr {
+      border-bottom: 1px solid var(--stone-150);
+    }
+
+    section.nutrition table tr:last-child {
+      border: none;
+    }
+
+    section.nutrition table th {
+      width: 50%;
+      font-weight: var(--font-weight-400);
+      font-family: var(--font-outfit);
+      color: var(--stone-600);
+      text-align: left;
+      padding: 10px 0 10px 30px;
+    }
+
+    section.nutrition table td {
+      font-weight: var(--font-weight-700);
+      font-family: var(--font-outfit);
+      color: var(--brown-800);
+    }
+
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+  <main class="recipe-container">
+
+    <img src="./assets/images/image-omelette.jpeg" alt="Omelette">
+
+    <h1>Simple Omelette Recipe</h1>
+
+    <p>
+      An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked
+      to perfection, optionally filled with your choice of cheese, vegetables, or meats.
+    </p>
+
+    <section class="preparation-time">
+
+      <h2>Preparation time</h2>
+
+      <ul>
+
+        <li><b>Total</b>: Approximately 10 minutes</li>
+
+        <li><b>Preparation</b>: 5 minutes</li>
+
+        <li><b>Cooking</b>: 5 minutes</li>
+
+      </ul>
+
+    </section>
+
+    <section class="ingredients">
+
+      <h2>Ingredients</h2>
+
+      <ul>
+
+        <li>2-3 large eggs</li>
+
+        <li>Salt, to taste</li>
+
+        <li>Pepper, to taste</li>
+
+        <li>1 tablespoon of butter or oil</li>
+
+        <li>Optional fillings: cheese, diced vegetables, cooked meats, herbs</li>
+
+      </ul>
+
+      <hr>
+
+    </section>
+
+
+    <section class="instructions">
+
+      <h2>Instructions</h2>
+
+      <ol>
+
+        <li>
+          <b>Beat the eggs</b>: In a bowl, beat the eggs with a pinch of salt and pepper until they are well mixed.   You can add a tablespoon of water or milk for a fluffier texture.
+        </li>
+
+        <li>
+          <b>Heat the pan</b>: Place a non-stick frying pan over medium heat and add butter or oil.
+        </li>
+
+        <li>
+          <b>Cook the omelette</b>: Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure 
+          the eggs evenly coat the surface.
+        </li>
+
+        <li>
+          <b>Add fillings (optional)</b>: When the eggs begin to set at the edges but are still slightly runny in the 
+          middle, sprinkle your chosen fillings over one half of the omelette.
+        </li>
+
+        <li>
+          <b>Fold and serve</b>: As the omelette continues to cook, carefully lift one edge and fold it over the 
+          fillings. Let it cook for another minute, then slide it onto a plate.
+        </li>
+
+        <li>
+          <b>Enjoy</b>: Serve hot, with additional salt and pepper if needed.
+        </li>
+
+      </ol>
+
+      <hr>
+
+    </section>
+
+    <section class="nutrition">
+
+      <h2>Nutrition</h2>
+
+      <p>The table below shows nutritional values per serving without the additional fillings.</p>
+
+      <table>
+      
+        <tr>
+          <th>Calories</th>
+          <td>277kcal</td>
+        </tr>
+        
+        <tr>
+          <th>Carbs</th>
+          <td>0g</td>
+        </tr>
+        
+        <tr>
+          <th>Protein</th>
+          <td>20g</td>
+        </tr>
+
+        <tr>
+          <th>Fat</th>
+          <td>22g</td>
+        </tr>
+
+      </table>
+
+    </section>
+
+  </main>
+  
+  <!-- <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="#">Your Name Here</a>.
+  </footer> -->
+</body>
+</html>
