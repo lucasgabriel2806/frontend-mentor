@@ -24,7 +24,8 @@
       --brown-800: hsl(14, 45%, 36%);
       --rose-800: hsl(332, 51%, 32%);
       --rose-50: hsl(330, 100%, 98%);
-      --font-size-paragraph: 16px;
+      --link-color: hsl(228, 45%, 44%);
+      --font-size-paragraph: 1rem;
       --font-young-serif: 'Young Serif', serif;
       --font-outfit: 'Outfit', sans-serif;
       --font-weight-400: 400;
@@ -40,10 +41,11 @@
 
     body {
       display: flex;
+      flex-direction: column;
+      align-items: center;
       justify-content: center;
       background-color: var(--stone-100);
-      margin-top: 150px;
-      margin-bottom: 150px;
+      margin-top: 9.375rem;
     }
 
     /* MAIN */
@@ -51,31 +53,32 @@
     main.recipe-container {
       display: flex;
       flex-direction: column;
-      width: 800px;
-      padding: 50px;
-      border-radius: 25px;
+      width: 50rem;
+      padding: 3.125rem;
+      border-radius: 1.5625rem;
       background-color: var(--white);
+      margin-bottom: 8.125rem;
     }
 
     main.recipe-container img {
-      width: 700px;
-      border-radius: 12px;
-      margin-bottom: 30px;
+      width: 100%;
+      border-radius: 0.75rem;
+      margin-bottom: 1.875rem;
     }
 
     main.recipe-container h1 {
       font-family: var(--font-young-serif);
       color: var(--stone-900);
-      font-size: 42px;
+      font-size: 2.625rem;
       font-weight: var(--font-weight-400);
-      margin-bottom: 20px;
+      margin-bottom: 1.25rem;
     }
 
     main.recipe-container p {
       font-size: var(--font-size-paragraph);
       font-family: var(--font-outfit);
       color: var(--stone-600);
-      margin-bottom: 20px;
+      margin-bottom: 1.25rem;
     }
 
     /* PREPARATION TIME */
@@ -83,32 +86,32 @@
     section.preparation-time {
       background-color: var(--rose-50);      
       font-family: var(--font-outfit);
-      padding: 30px;
-      border-radius: 12px;
-      margin-bottom: 30px;
+      padding: 1.875rem;
+      border-radius: 0.75rem;
+      margin-bottom: 1.875rem;
     }
 
     section.preparation-time h2 {
       color: var(--rose-800);
-      font-size: 20px;
+      font-size: 1.25rem;
       font-weight: var(--font-weight-600);
-      margin-bottom: 15px;
+      margin-bottom: 0.9375rem;
     }
 
     section.preparation-time ul {
       list-style-position: outside;
-      padding-left: 22px;
+      padding-left: 1.375rem;
       color: var(--stone-600);
     }
 
     section.preparation-time ul li {
-      padding-left: 20px;
+      padding-left: 1.25rem;
       line-height: 2;
     }
 
     section.preparation-time ul li::marker {
       color: var(--rose-800);
-      font-size: 15px;
+      font-size: 0.9375rem;
     }
 
     section.preparation-time ul li b {
@@ -123,8 +126,8 @@
       color: var(--brown-800);
       font-family: var(--font-young-serif);
       font-weight: var(--font-weight-400);
-      font-size: 30px;
-      margin-bottom: 20px;
+      font-size: 1.875rem;
+      margin-bottom: 1.25rem;
     }
 
     hr {
@@ -134,47 +137,47 @@
     }
 
     section.ingredients {
-      margin-bottom: 30px;
+      margin-bottom: 1.875rem;
     }
 
     section.ingredients ul {
       list-style-position: outside;
-      padding-left: 22px;
+      padding-left: 1.375rem;
       color: var(--stone-600);
-      margin-bottom: 20px;
+      margin-bottom: 1.25rem;
     }
 
     section.ingredients ul li {
-      padding-left: 20px;
+      padding-left: 1.25rem;
       line-height: 2;
     }
 
     section.ingredients ul li::marker {
-      font-size: 15px;
+      font-size: 0.9375rem;
     }    
     
     /* INSTRUCTIONS */
 
     section.instructions {
-      margin-bottom: 30px;
+      margin-bottom: 1.875rem;
     }
 
     section.instructions ol {
       list-style-position: outside;
-      padding-left: 22px;
+      padding-left: 1.375rem;
       color: var(--stone-600);
-      margin-bottom: 20px;
+      margin-bottom: 1.25rem;
       font-family: var(--font-outfit);
     }
 
     section.instructions ol li {
-      padding-left: 20px;
+      padding-left: 1.25rem;
       line-height: 2;
     }
 
     section.instructions ol li::marker {
       font-weight: var(--font-weight-700);
-      font-size: 16px;
+      font-size: 1rem;
     }
 
     /* NUTRITION */
@@ -198,7 +201,7 @@
       font-family: var(--font-outfit);
       color: var(--stone-600);
       text-align: left;
-      padding: 10px 0 10px 30px;
+      padding: 0.625rem 0 0.625rem 1.875rem;
     }
 
     section.nutrition table td {
@@ -207,8 +210,8 @@
       color: var(--brown-800);
     }
 
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution { font-size: 1rem; text-align: center; }
+    .attribution a { color: var(--link-color) }
   </style>
 </head>
 <body>
@@ -309,26 +312,30 @@
       <p>The table below shows nutritional values per serving without the additional fillings.</p>
 
       <table>
-      
-        <tr>
-          <th>Calories</th>
-          <td>277kcal</td>
-        </tr>
-        
-        <tr>
-          <th>Carbs</th>
-          <td>0g</td>
-        </tr>
-        
-        <tr>
-          <th>Protein</th>
-          <td>20g</td>
-        </tr>
 
-        <tr>
-          <th>Fat</th>
-          <td>22g</td>
-        </tr>
+        <tbody>
+      
+          <tr>
+            <th scope="row">Calories</th>
+            <td>277kcal</td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Carbs</th>
+            <td>0g</td>
+          </tr>
+          
+          <tr>
+            <th scope="row">Protein</th>
+            <td>20g</td>
+          </tr>
+
+          <tr>
+            <th scope="row">Fat</th>
+            <td>22g</td>
+          </tr>
+
+        </tbody>
 
       </table>
 
@@ -336,9 +343,11 @@
 
   </main>
   
-  <!-- <footer class="attribution">
-    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </footer> -->
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
+    <br>
+    Coded by <a href="https://github.com/lucasgabriel2806" target="_blank">Lucas Gabriel de Paula Pinto</a>.
+  </footer>
+
 </body>
 </html>
